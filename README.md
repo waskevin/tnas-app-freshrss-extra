@@ -7,6 +7,7 @@
 - 目标架构：`linux/amd64`、`linux/arm64`
 - 上游许可证：AGPL-3.0（详见 `LICENSE-NOTICE.md`）；仅引用并分发上游镜像。
 - 真实 NAS 证据：`publish/reserve-freshrss-runtime-20261208.json`
+- 修正版：`v1.0.2` 包内版本字段已与文件名一致；`SHA256SUMS-1.0.2` 对应新包。既有 `v1.0.1` Release 不覆盖。
 
 ```bash
 docker compose up -d
